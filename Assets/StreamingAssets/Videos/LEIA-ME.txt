@@ -1,0 +1,4 @@
+Coloque aqui os vídeos dos hotspots (MP4, H.264, AAC).
+O nome do arquivo precisa bater com o campo "videoFile" do hotspot.
+Padrão atual: pesquisa_hidrologica.mp4
+Após copiar o arquivo, gere o build WebGL de novo.

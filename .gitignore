@@ -1,0 +1,27 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+MemoryCaptures/
+UnityLockfile
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+.vs/
+.vscode/
+.idea/
+.DS_Store
+
+# Test video (replace with the real one before sharing)
+Assets/StreamingAssets/Videos/pesquisa_hidrologica.mp4
+
+# Unity Burst/WASM generated output
+Data/
