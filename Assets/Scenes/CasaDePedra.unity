@@ -150,7 +150,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1679946681}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &153671375
+--- !u!1 &218570727
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -158,7 +158,7 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 153671376}
+  - component: {fileID: 218570728}
   m_Layer: 0
   m_Name: Hot_1_Portico
   m_TagString: Untagged
@@ -166,20 +166,20 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &153671376
+--- !u!4 &218570728
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 153671375}
+  m_GameObject: {fileID: 218570727}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -38.642105, y: 68.85896, z: 28.077303}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1745538309}
+  m_Father: {fileID: 1961647207}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &269394522
 GameObject:
@@ -211,6 +211,37 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1679946681}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &276420953
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 276420954}
+  m_Layer: 0
+  m_Name: Hot_5_Video
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &276420954
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 276420953}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 11.509216, y: 95.15485, z: -1.4397163}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1961647207}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &278325409
 GameObject:
@@ -304,37 +335,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1254442568}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &642707442
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 642707443}
-  m_Layer: 0
-  m_Name: Hot_5_Video
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &642707443
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 642707442}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 11.509216, y: 95.15485, z: -1.4397163}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1745538309}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &792040717
 GameObject:
@@ -528,6 +528,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1679946681}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1165216886
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1165216887}
+  m_Layer: 0
+  m_Name: Hot_3_Geologia
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1165216887
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1165216886}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 95.09475, y: 3.1192524, z: 57.594322}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1961647207}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1206579691
 GameObject:
   m_ObjectHideFlags: 0
@@ -662,27 +693,25 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::HotspotUI
   hotspots:
   - title: "P\xF3rtico da Casa de Pedra"
-    body: "Gruta do PETAR (Vale do Ribeira, SP), descrita como a maior boca de caverna do Brasil.\n[Confirmar dimens\xF5es com a equipe do IGc-USP antes de divulgar.]"
+    body: "A Casa de Pedra \xE9 a entrada de uma caverna no PETAR (Parque Estadual Tur\xEDstico do Alto Ribeira), no Vale do Ribeira, em S\xE3o Paulo. O p\xF3rtico \xE9 apontado como uma das maiores bocas de caverna do Brasil."
     videoFile: 
-    anchor: {fileID: 153671376}
+    anchor: {fileID: 218570728}
   - title: "Monitoramento hidrol\xF3gico"
-    body: "Projeto de monitoramento hidrol\xF3gico da caverna, para subsidiar um plano de abertura \xE0 visita\xE7\xE3o.\n[Texto da pesquisa: confirmar com a equipe.]"
+    body: "O projeto estuda como a \xE1gua se movimenta dentro da caverna, para embasar um plano de abertura \xE0 visita\xE7\xE3o com seguran\xE7a."
     videoFile: 
-    anchor: {fileID: 1489539932}
+    anchor: {fileID: 1407891411}
   - title: "Contexto geol\xF3gico"
-    body: "[Texto sobre a geologia do afloramento calc\xE1rio a ser fornecido pela equipe de geologia.]"
+    body: "A regi\xE3o \xE9 formada por rochas calc\xE1rias, que a \xE1gua dissolve lentamente. Ao longo de muito tempo, esse processo criou cavernas e grandes aberturas como esta."
     videoFile: 
-    anchor: {fileID: 1720979553}
+    anchor: {fileID: 1165216887}
   - title: Levantamento por drone (LIDAR)
-    body: 'A nuvem de pontos foi obtida com LIDAR embarcado em drone e convertida em malha 3D.
-
-      [Confirmar detalhes do levantamento com a equipe.]'
+    body: "O modelo 3D foi constru\xEDdo a partir de uma nuvem de pontos obtida com LIDAR embarcado em drone, que mede dist\xE2ncias com alta precis\xE3o."
     videoFile: 
-    anchor: {fileID: 2024925524}
+    anchor: {fileID: 1662876704}
   - title: "V\xEDdeo: pesquisa hidrol\xF3gica"
-    body: "V\xEDdeo explicativo sobre a pesquisa hidrol\xF3gica.\n[Coloque o arquivo em Assets/StreamingAssets/Videos com o nome abaixo.]"
+    body: "V\xEDdeo explicativo sobre a pesquisa hidrol\xF3gica da Casa de Pedra."
     videoFile: pesquisa_hidrologica.mp4
-    anchor: {fileID: 642707443}
+    anchor: {fileID: 276420954}
 --- !u!1 &1239105420
 GameObject:
   m_ObjectHideFlags: 0
@@ -750,7 +779,7 @@ Transform:
   - {fileID: 606056831}
   m_Father: {fileID: 844684607}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1489539931
+--- !u!1 &1407891410
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -758,7 +787,7 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1489539932}
+  - component: {fileID: 1407891411}
   m_Layer: 0
   m_Name: Hot_2_Hidrologia
   m_TagString: Untagged
@@ -766,20 +795,20 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &1489539932
+--- !u!4 &1407891411
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1489539931}
+  m_GameObject: {fileID: 1407891410}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 44.94343, y: -10.028689, z: 42.83581}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1745538309}
+  m_Father: {fileID: 1961647207}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1660695319
 GameObject:
@@ -811,6 +840,37 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1679946681}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1662876703
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1662876704}
+  m_Layer: 0
+  m_Name: Hot_4_LIDAR
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1662876704
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1662876703}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -72.07632, y: 42.563076, z: 87.11134}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1961647207}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1671192342
 PrefabInstance:
@@ -966,7 +1026,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1254442568}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1720979552
+--- !u!1 &1961647206
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -974,38 +1034,7 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1720979553}
-  m_Layer: 0
-  m_Name: Hot_3_Geologia
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1720979553
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1720979552}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 95.09475, y: 3.1192524, z: 57.594322}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1745538309}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1745538308
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1745538309}
+  - component: {fileID: 1961647207}
   m_Layer: 0
   m_Name: Hotspots
   m_TagString: Untagged
@@ -1013,56 +1042,25 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &1745538309
+--- !u!4 &1961647207
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1745538308}
+  m_GameObject: {fileID: 1961647206}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 153671376}
-  - {fileID: 1489539932}
-  - {fileID: 1720979553}
-  - {fileID: 2024925524}
-  - {fileID: 642707443}
+  - {fileID: 218570728}
+  - {fileID: 1407891411}
+  - {fileID: 1165216887}
+  - {fileID: 1662876704}
+  - {fileID: 276420954}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &2024925523
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2024925524}
-  m_Layer: 0
-  m_Name: Hot_4_LIDAR
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &2024925524
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2024925523}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -72.07632, y: 42.563076, z: 87.11134}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1745538309}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
@@ -1072,4 +1070,4 @@ SceneRoots:
   - {fileID: 831328871}
   - {fileID: 1671192342}
   - {fileID: 844684607}
-  - {fileID: 1745538309}
+  - {fileID: 1961647207}
